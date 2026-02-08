@@ -1,0 +1,69 @@
+{
+  "sources": [
+    {
+      "name": "The Economic Times - Business",
+      "category": "Business News (India)",
+      "url": "https://economictimes.indiatimes.com/rssfeeds/1898055.cms"
+    },
+    {
+      "name": "Business Standard - Latest News",
+      "category": "Business News (India)",
+      "url": "https://www.business-standard.com/rss/latest.rss"
+    },
+    {
+      "name": "LiveMint - Top News",
+      "category": "Business News (India)",
+      "url": "https://www.livemint.com/rss"
+    },
+    {
+      "name": "Moneycontrol - Business",
+      "category": "Business News (India)",
+      "url": "https://www.moneycontrol.com/rss/business.xml"
+    },
+    {
+      "name": "Financial Express - Top News",
+      "category": "Business News (India)",
+      "url": "https://www.financialexpress.com/feed/"
+    },
+    {
+      "name": "Business Today - Home",
+      "category": "Business News (India)",
+      "url": "https://www.businesstoday.in/rss/home"
+    },
+    {
+      "name": "The Hindu BusinessLine",
+      "category": "Business News (India)",
+      "url": "https://www.thehindubusinessline.com/feeder/default.rss"
+    },
+    {
+      "name": "Indian Express - Business",
+      "category": "Business News (India)",
+      "url": "https://indianexpress.com/section/business/feed/"
+    },
+    {
+      "name": "CNBC TV18",
+      "category": "Business News (India)",
+      "url": "https://www.cnbctv18.com/rss/"
+    },
+    {
+      "name": "VC Circle",
+      "category": "Private Equity & Investment Banking",
+      "url": "https://www.vccircle.com/rss"
+    },
+    {
+      "name": "Inc42",
+      "category": "Private Equity & Investment Banking",
+      "url": "https://inc42.com/feed/"
+    },
+    {
+      "name": "YourStory",
+      "category": "Private Equity & Investment Banking",
+      "url": "https://yourstory.com/feed"
+    },
+    {
+      "name": "Tech in Asia",
+      "category": "Private Equity & Investment Banking",
+      "url": "https://www.techinasia.com/feed"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>India Business News Aggregator</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <div>
+        <h1>India Business News Aggregator</h1>
+        <p>
+          Combined RSS headlines from top Indian business publications and private
+          equity / investment banking sources.
+        </p>
+      </div>
+      <div class="actions">
+        <label>
+          Category
+          <select id="categoryFilter"></select>
+        </label>
+        <label>
+          Search
+          <input id="searchInput" type="search" placeholder="Search headlines" />
+        </label>
+        <button id="refreshButton">Refresh</button>
+      </div>
+    </header>
+
+    <section class="meta">
+      <div>
+        <strong>Last updated:</strong>
+        <span id="lastUpdated">Loading...</span>
+      </div>
+      <div>
+        <a href="combined.xml">Open combined RSS feed</a>
+      </div>
+    </section>
+    <section class="status" id="feedStatus"></section>
+
+    <main id="newsContainer" class="grid"></main>
+
+    <template id="cardTemplate">
+      <article class="card">
+        <div class="card-header">
+          <span class="source"></span>
+          <span class="category"></span>
+        </div>
+        <h2 class="title"></h2>
+        <p class="summary"></p>
+        <div class="card-footer">
+          <time class="published"></time>
+          <a class="link" target="_blank" rel="noreferrer">Read more</a>
+        </div>
+      </article>
+    </template>
+
+    <script src="app.js"></script>
+  </body>
+</html>
